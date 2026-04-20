@@ -1,6 +1,20 @@
-# Crawl4AI Proxy — Configuration Reference
+# Crawl4AI Proxy — Wiki
 
-All configuration is done via environment variables. This document lists every variable, its default value, accepted values, recommended value, and purpose.
+A lightweight proxy server that lets [OpenWebUI](https://github.com/open-webui/open-webui) interact with [Crawl4AI](https://github.com/unclecode/crawl4ai), making web search faster and more usable without paying for an API service. Forked from [lennyerik/crawl4ai-proxy](https://github.com/lennyerik/crawl4ai-proxy/) and updated for Crawl4AI **0.8.x** (tested against **0.8.6**).
+
+### Wiki Pages
+
+| Page | Description |
+|------|-------------|
+| **Home** (this page) | Complete configuration reference, recommended profiles, OpenWebUI integration, troubleshooting |
+| [API Reference](/byfebian/crawl4ai-proxy/wiki/API-Reference) | All endpoints, request/response formats, and `curl` examples |
+| [Changelog](/byfebian/crawl4ai-proxy/wiki/Changelog) | Version history with detailed changes per release |
+
+---
+
+## Configuration Reference
+
+All configuration is done via environment variables. This section lists every variable, its default value, accepted values, recommended value, and purpose.
 
 ## Table of Contents
 
